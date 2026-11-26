@@ -1,0 +1,1007 @@
+{
+ "version": "2026-11",
+ "note": "Dates for lunar/Islamic festivals are approximate (±1 day) and must be confirmed against a Tamil panchangam each year. 'uplift' values are PLANNING ASSUMPTIONS, replaced automatically by observed uplift once the shop has sales history around the same festival.",
+ "festivals": [
+  {
+   "id": "pongal",
+   "name": "Pongal (Thai Pongal)",
+   "type": "festival",
+   "region": "Tamil Nadu",
+   "dates": [
+    "2026-01-15",
+    "2027-01-15"
+   ],
+   "approx": false,
+   "before": 6,
+   "after": 3,
+   "shape": "peak",
+   "image": "pongal",
+   "description": "Four-day harvest festival (Bhogi → Kaanum Pongal). Big demand for rice, jaggery, ghee, dry fruits and new clothes.",
+   "demand": {
+    "grocery": {
+     "keywords": [
+      "rice",
+      "jaggery",
+      "sugar",
+      "moong",
+      "dal",
+      "ghee",
+      "cashew",
+      "raisin",
+      "cardamom",
+      "sugarcane",
+      "turmeric",
+      "banana",
+      "coconut",
+      "milk",
+      "oil",
+      "aval"
+     ],
+     "uplift": 0.7
+    },
+    "fashion": {
+     "keywords": [
+      "saree",
+      "dhoti",
+      "shirt",
+      "kids",
+      "dress",
+      "kurta",
+      "ethnic",
+      "vesti"
+     ],
+     "uplift": 0.7
+    },
+    "bakery": {
+     "keywords": [
+      "sweet",
+      "cake",
+      "biscuit"
+     ],
+     "uplift": 0.3
+    },
+    "electronics": {
+     "keywords": [
+      "tv",
+      "television",
+      "mobile",
+      "speaker"
+     ],
+     "uplift": 0.2
+    },
+    "cosmetics": {
+     "keywords": [
+      "gift",
+      "perfume",
+      "hair oil",
+      "face"
+     ],
+     "uplift": 0.25
+    }
+   }
+  },
+  {
+   "id": "deepavali",
+   "name": "Deepavali",
+   "type": "festival",
+   "region": "India",
+   "dates": [
+    "2025-10-20",
+    "2026-11-08",
+    "2027-10-29"
+   ],
+   "approx": true,
+   "before": 12,
+   "after": 2,
+   "shape": "peak",
+   "image": "deepavali",
+   "description": "Festival of lights: sweets, snacks, new clothes, gifts, electronics and lighting.",
+   "demand": {
+    "grocery": {
+     "keywords": [
+      "sweet",
+      "sugar",
+      "ghee",
+      "oil",
+      "dry fruit",
+      "cashew",
+      "almond",
+      "flour",
+      "maida",
+      "gram",
+      "cardamom",
+      "besan",
+      "snack"
+     ],
+     "uplift": 0.8
+    },
+    "fashion": {
+     "keywords": [
+      "saree",
+      "shirt",
+      "dress",
+      "kurta",
+      "kids",
+      "ethnic",
+      "shoe",
+      "sandal"
+     ],
+     "uplift": 0.8
+    },
+    "bakery": {
+     "keywords": [
+      "sweet",
+      "cake",
+      "biscuit",
+      "snack",
+      "cookie"
+     ],
+     "uplift": 0.6
+    },
+    "electronics": {
+     "keywords": [
+      "tv",
+      "television",
+      "mobile",
+      "laptop",
+      "speaker",
+      "appliance",
+      "phone"
+     ],
+     "uplift": 0.5
+    },
+    "cosmetics": {
+     "keywords": [
+      "gift",
+      "perfume",
+      "face",
+      "lipstick",
+      "hair",
+      "cream"
+     ],
+     "uplift": 0.5
+    },
+    "hardware": {
+     "keywords": [
+      "light",
+      "bulb",
+      "paint",
+      "lamp",
+      "electrical",
+      "wire"
+     ],
+     "uplift": 0.4
+    },
+    "stationery": {
+     "keywords": [
+      "gift",
+      "pen",
+      "diary"
+     ],
+     "uplift": 0.15
+    }
+   }
+  },
+  {
+   "id": "karthigai_deepam",
+   "name": "Karthigai Deepam",
+   "type": "festival",
+   "region": "Tamil Nadu",
+   "dates": [
+    "2026-11-24"
+   ],
+   "approx": false,
+   "before": 5,
+   "after": 1,
+   "shape": "peak",
+   "image": "karthigai",
+   "description": "Festival of lamps. Demand for lamp oil, ghee, jaggery, aval, pori and wicks.",
+   "demand": {
+    "grocery": {
+     "keywords": [
+      "oil",
+      "gingelly",
+      "sesame",
+      "ghee",
+      "jaggery",
+      "rice",
+      "aval",
+      "pori",
+      "puffed",
+      "wick",
+      "camphor",
+      "coconut"
+     ],
+     "uplift": 0.4
+    },
+    "hardware": {
+     "keywords": [
+      "lamp",
+      "bulb",
+      "light",
+      "candle"
+     ],
+     "uplift": 0.3
+    }
+   }
+  },
+  {
+   "id": "christmas",
+   "name": "Christmas",
+   "type": "festival",
+   "region": "India",
+   "dates": [
+    "2025-12-25",
+    "2026-12-25",
+    "2027-12-25"
+   ],
+   "approx": false,
+   "before": 8,
+   "after": 1,
+   "shape": "peak",
+   "image": "christmas",
+   "description": "Cakes, plum cake, dry fruits, chocolates, gifts and party clothing.",
+   "demand": {
+    "bakery": {
+     "keywords": [
+      "cake",
+      "plum",
+      "biscuit",
+      "cookie",
+      "bread",
+      "chocolate"
+     ],
+     "uplift": 1.0
+    },
+    "grocery": {
+     "keywords": [
+      "dry fruit",
+      "cashew",
+      "raisin",
+      "butter",
+      "egg",
+      "chocolate",
+      "soft drink",
+      "cola",
+      "flour",
+      "sugar"
+     ],
+     "uplift": 0.5
+    },
+    "fashion": {
+     "keywords": [
+      "dress",
+      "shirt",
+      "party",
+      "kids",
+      "shoe"
+     ],
+     "uplift": 0.45
+    },
+    "cosmetics": {
+     "keywords": [
+      "gift",
+      "perfume",
+      "lipstick"
+     ],
+     "uplift": 0.35
+    },
+    "stationery": {
+     "keywords": [
+      "gift",
+      "card",
+      "diary"
+     ],
+     "uplift": 0.3
+    },
+    "electronics": {
+     "keywords": [
+      "tv",
+      "mobile",
+      "speaker",
+      "headphone",
+      "light"
+     ],
+     "uplift": 0.3
+    }
+   }
+  },
+  {
+   "id": "new_year",
+   "name": "New Year",
+   "type": "holiday",
+   "region": "India",
+   "dates": [
+    "2026-01-01",
+    "2027-01-01"
+   ],
+   "approx": false,
+   "before": 3,
+   "after": 0,
+   "shape": "peak",
+   "image": "new_year",
+   "description": "Party & celebration demand: cakes, snacks, soft drinks and gifts.",
+   "demand": {
+    "bakery": {
+     "keywords": [
+      "cake",
+      "cookie",
+      "chocolate"
+     ],
+     "uplift": 0.6
+    },
+    "grocery": {
+     "keywords": [
+      "snack",
+      "chips",
+      "soft drink",
+      "cola",
+      "chocolate",
+      "juice"
+     ],
+     "uplift": 0.35
+    },
+    "fashion": {
+     "keywords": [
+      "dress",
+      "party",
+      "shirt"
+     ],
+     "uplift": 0.3
+    },
+    "stationery": {
+     "keywords": [
+      "diary",
+      "calendar",
+      "planner"
+     ],
+     "uplift": 0.8
+    }
+   }
+  },
+  {
+   "id": "tamil_new_year",
+   "name": "Tamil New Year (Puthandu)",
+   "type": "festival",
+   "region": "Tamil Nadu",
+   "dates": [
+    "2026-04-14",
+    "2027-04-14"
+   ],
+   "approx": false,
+   "before": 5,
+   "after": 1,
+   "shape": "peak",
+   "image": "tamil_new_year",
+   "description": "Mango, neem, jaggery, banana, jackfruit and rice-based dishes; new clothes.",
+   "demand": {
+    "grocery": {
+     "keywords": [
+      "mango",
+      "neem",
+      "jaggery",
+      "banana",
+      "jackfruit",
+      "rice",
+      "sugar",
+      "oil",
+      "ghee",
+      "coconut"
+     ],
+     "uplift": 0.45
+    },
+    "fashion": {
+     "keywords": [
+      "saree",
+      "shirt",
+      "dress",
+      "kids",
+      "vesti"
+     ],
+     "uplift": 0.5
+    },
+    "bakery": {
+     "keywords": [
+      "sweet",
+      "cake"
+     ],
+     "uplift": 0.2
+    }
+   }
+  },
+  {
+   "id": "holi",
+   "name": "Holi",
+   "type": "festival",
+   "region": "India",
+   "dates": [
+    "2026-03-04",
+    "2027-03-22"
+   ],
+   "approx": false,
+   "before": 4,
+   "after": 1,
+   "shape": "peak",
+   "image": "holi",
+   "description": "Colours, sweets, snacks and cold drinks.",
+   "demand": {
+    "grocery": {
+     "keywords": [
+      "sweet",
+      "snack",
+      "cold drink",
+      "cola",
+      "milk",
+      "sugar",
+      "flour",
+      "juice"
+     ],
+     "uplift": 0.25
+    },
+    "fashion": {
+     "keywords": [
+      "white",
+      "kurta",
+      "tshirt",
+      "t-shirt"
+     ],
+     "uplift": 0.3
+    },
+    "cosmetics": {
+     "keywords": [
+      "hair oil",
+      "moisturizer",
+      "oil",
+      "cream"
+     ],
+     "uplift": 0.3
+    }
+   }
+  },
+  {
+   "id": "maha_shivaratri",
+   "name": "Maha Shivaratri",
+   "type": "festival",
+   "region": "India",
+   "dates": [
+    "2026-02-15",
+    "2027-03-06"
+   ],
+   "approx": true,
+   "before": 2,
+   "after": 0,
+   "shape": "peak",
+   "image": "shivaratri",
+   "description": "Fasting-related demand for fruits, milk, honey and sabudana.",
+   "demand": {
+    "grocery": {
+     "keywords": [
+      "fruit",
+      "milk",
+      "honey",
+      "banana",
+      "sabudana",
+      "apple",
+      "dry fruit"
+     ],
+     "uplift": 0.2
+    }
+   }
+  },
+  {
+   "id": "ramzan_eid",
+   "name": "Ramzan / Eid al-Fitr",
+   "type": "festival",
+   "region": "India",
+   "dates": [
+    "2026-03-20",
+    "2027-03-10"
+   ],
+   "approx": true,
+   "before": 14,
+   "after": 1,
+   "shape": "peak",
+   "image": "eid",
+   "description": "Dates, vermicelli, dry fruits, ghee, milk and new clothes. Moon-sighting can shift the date by a day.",
+   "demand": {
+    "grocery": {
+     "keywords": [
+      "dates",
+      "vermicelli",
+      "sewai",
+      "sugar",
+      "milk",
+      "dry fruit",
+      "rice",
+      "ghee",
+      "cashew",
+      "almond",
+      "rose"
+     ],
+     "uplift": 0.6
+    },
+    "fashion": {
+     "keywords": [
+      "kurta",
+      "dress",
+      "saree",
+      "shirt",
+      "kids",
+      "shoe"
+     ],
+     "uplift": 0.6
+    },
+    "cosmetics": {
+     "keywords": [
+      "perfume",
+      "attar",
+      "gift",
+      "lipstick"
+     ],
+     "uplift": 0.5
+    },
+    "bakery": {
+     "keywords": [
+      "sweet",
+      "cake",
+      "biscuit"
+     ],
+     "uplift": 0.4
+    }
+   }
+  },
+  {
+   "id": "vinayagar_chaturthi",
+   "name": "Vinayagar Chaturthi",
+   "type": "festival",
+   "region": "Tamil Nadu",
+   "dates": [
+    "2026-09-14",
+    "2027-09-04"
+   ],
+   "approx": true,
+   "before": 5,
+   "after": 1,
+   "shape": "peak",
+   "image": "ganesh",
+   "description": "Coconut, jaggery, rice flour, banana, flowers and fruits for kozhukattai and puja.",
+   "demand": {
+    "grocery": {
+     "keywords": [
+      "coconut",
+      "jaggery",
+      "rice flour",
+      "banana",
+      "sugar",
+      "fruit",
+      "betel",
+      "camphor",
+      "flour"
+     ],
+     "uplift": 0.5
+    },
+    "fashion": {
+     "keywords": [
+      "dress",
+      "kids",
+      "dhoti"
+     ],
+     "uplift": 0.2
+    }
+   }
+  },
+  {
+   "id": "navaratri",
+   "name": "Navaratri / Ayudha Puja",
+   "type": "festival",
+   "region": "Tamil Nadu",
+   "dates": [
+    "2026-10-19",
+    "2027-10-08"
+   ],
+   "approx": true,
+   "before": 9,
+   "after": 1,
+   "shape": "peak",
+   "image": "navaratri",
+   "description": "Sundal (pulses), fruits, coconut; books & tools worshipped on Saraswati/Ayudha Puja.",
+   "demand": {
+    "grocery": {
+     "keywords": [
+      "sundal",
+      "chickpea",
+      "kadalai",
+      "gram",
+      "pulses",
+      "fruit",
+      "coconut",
+      "betel",
+      "banana",
+      "jaggery"
+     ],
+     "uplift": 0.35
+    },
+    "stationery": {
+     "keywords": [
+      "book",
+      "pen",
+      "notebook",
+      "pencil"
+     ],
+     "uplift": 0.5
+    },
+    "hardware": {
+     "keywords": [
+      "tool",
+      "paint",
+      "wrench",
+      "hammer"
+     ],
+     "uplift": 0.35
+    },
+    "fashion": {
+     "keywords": [
+      "dress",
+      "saree"
+     ],
+     "uplift": 0.3
+    }
+   }
+  },
+  {
+   "id": "onam",
+   "name": "Onam",
+   "type": "festival",
+   "region": "Kerala / South India",
+   "dates": [
+    "2027-09-12"
+   ],
+   "approx": false,
+   "before": 8,
+   "after": 2,
+   "shape": "peak",
+   "image": "onam",
+   "description": "Banana, vegetables, coconut, rice, ghee and payasam ingredients.",
+   "demand": {
+    "grocery": {
+     "keywords": [
+      "banana",
+      "vegetable",
+      "rice",
+      "coconut",
+      "jaggery",
+      "ghee",
+      "coconut oil",
+      "milk"
+     ],
+     "uplift": 0.5
+    },
+    "fashion": {
+     "keywords": [
+      "saree",
+      "mundu",
+      "dress",
+      "kids"
+     ],
+     "uplift": 0.5
+    }
+   }
+  },
+  {
+   "id": "valentines",
+   "name": "Valentine's Day",
+   "type": "holiday",
+   "region": "Global",
+   "dates": [
+    "2026-02-14",
+    "2027-02-14"
+   ],
+   "approx": false,
+   "before": 5,
+   "after": 0,
+   "shape": "peak",
+   "image": "valentines",
+   "description": "Chocolates, cakes, perfumes and gifts.",
+   "demand": {
+    "bakery": {
+     "keywords": [
+      "cake",
+      "chocolate",
+      "cookie"
+     ],
+     "uplift": 0.5
+    },
+    "grocery": {
+     "keywords": [
+      "chocolate"
+     ],
+     "uplift": 0.3
+    },
+    "cosmetics": {
+     "keywords": [
+      "perfume",
+      "lipstick",
+      "gift",
+      "face",
+      "cream"
+     ],
+     "uplift": 0.4
+    },
+    "fashion": {
+     "keywords": [
+      "dress",
+      "shirt"
+     ],
+     "uplift": 0.2
+    }
+   }
+  },
+  {
+   "id": "republic_day",
+   "name": "Republic Day",
+   "type": "holiday",
+   "region": "India",
+   "dates": [
+    "2026-01-26",
+    "2027-01-26"
+   ],
+   "approx": false,
+   "before": 1,
+   "after": 0,
+   "shape": "peak",
+   "image": "flag",
+   "description": "National holiday: modest sweets/snack demand.",
+   "demand": {
+    "grocery": {
+     "keywords": [
+      "sweet",
+      "snack",
+      "biscuit",
+      "juice"
+     ],
+     "uplift": 0.1
+    },
+    "stationery": {
+     "keywords": [
+      "flag"
+     ],
+     "uplift": 0.3
+    }
+   }
+  },
+  {
+   "id": "independence_day",
+   "name": "Independence Day",
+   "type": "holiday",
+   "region": "India",
+   "dates": [
+    "2026-08-15",
+    "2027-08-15"
+   ],
+   "approx": false,
+   "before": 1,
+   "after": 0,
+   "shape": "peak",
+   "image": "flag",
+   "description": "National holiday: modest sweets/snack demand.",
+   "demand": {
+    "grocery": {
+     "keywords": [
+      "sweet",
+      "snack",
+      "biscuit",
+      "juice"
+     ],
+     "uplift": 0.1
+    },
+    "stationery": {
+     "keywords": [
+      "flag"
+     ],
+     "uplift": 0.3
+    }
+   }
+  },
+  {
+   "id": "back_to_school",
+   "name": "Back-to-School Season",
+   "type": "season",
+   "region": "Tamil Nadu",
+   "dates": [
+    "2026-06-08",
+    "2027-06-07"
+   ],
+   "approx": true,
+   "before": 14,
+   "after": 14,
+   "shape": "peak",
+   "image": "school",
+   "description": "School reopening: notebooks, pens, bags, uniforms, shoes, lunch boxes.",
+   "demand": {
+    "stationery": {
+     "keywords": [
+      "notebook",
+      "pen",
+      "pencil",
+      "bag",
+      "geometry",
+      "file",
+      "eraser",
+      "register",
+      "book",
+      "paper"
+     ],
+     "uplift": 0.9
+    },
+    "fashion": {
+     "keywords": [
+      "uniform",
+      "shoe",
+      "school",
+      "sock",
+      "bag",
+      "sandal"
+     ],
+     "uplift": 0.5
+    },
+    "grocery": {
+     "keywords": [
+      "biscuit",
+      "juice",
+      "snack"
+     ],
+     "uplift": 0.15
+    }
+   }
+  },
+  {
+   "id": "summer",
+   "name": "Summer Season",
+   "type": "season",
+   "region": "Tamil Nadu",
+   "dates": [
+    "2027-04-15"
+   ],
+   "approx": true,
+   "before": 0,
+   "after": 45,
+   "shape": "flat",
+   "image": "summer",
+   "description": "Hot-weather demand: cold drinks, juices, ice cream, lemon, ORS, fans and coolers.",
+   "demand": {
+    "grocery": {
+     "keywords": [
+      "cold drink",
+      "juice",
+      "ice cream",
+      "lemon",
+      "buttermilk",
+      "watermelon",
+      "mango",
+      "soda",
+      "curd",
+      "cola",
+      "water"
+     ],
+     "uplift": 0.35
+    },
+    "pharmacy": {
+     "keywords": [
+      "ors",
+      "glucose",
+      "sunscreen",
+      "electral",
+      "dextrose"
+     ],
+     "uplift": 0.4
+    },
+    "electronics": {
+     "keywords": [
+      "fan",
+      "cooler",
+      "ac",
+      "refrigerator",
+      "fridge"
+     ],
+     "uplift": 0.6
+    },
+    "fashion": {
+     "keywords": [
+      "cotton",
+      "tshirt",
+      "t-shirt",
+      "summer",
+      "sandal"
+     ],
+     "uplift": 0.2
+    },
+    "bakery": {
+     "keywords": [
+      "ice cream",
+      "juice",
+      "shake"
+     ],
+     "uplift": 0.2
+    }
+   }
+  },
+  {
+   "id": "ne_monsoon",
+   "name": "Northeast Monsoon",
+   "type": "season",
+   "region": "Tamil Nadu",
+   "dates": [
+    "2026-10-25",
+    "2027-10-25"
+   ],
+   "approx": true,
+   "before": 0,
+   "after": 45,
+   "shape": "flat",
+   "image": "monsoon",
+   "description": "Rainy-season demand: tea/coffee, instant food, cold & fever medicines, umbrellas and rain gear.",
+   "demand": {
+    "grocery": {
+     "keywords": [
+      "tea",
+      "coffee",
+      "biscuit",
+      "noodles",
+      "instant",
+      "rusk",
+      "soup"
+     ],
+     "uplift": 0.2
+    },
+    "pharmacy": {
+     "keywords": [
+      "cold",
+      "cough",
+      "paracetamol",
+      "vitamin c",
+      "fever",
+      "syrup"
+     ],
+     "uplift": 0.4
+    },
+    "hardware": {
+     "keywords": [
+      "umbrella",
+      "raincoat",
+      "torch",
+      "tarpaulin",
+      "pump",
+      "battery"
+     ],
+     "uplift": 0.5
+    },
+    "footwear": {
+     "keywords": [
+      "rain",
+      "gumboot",
+      "sandal"
+     ],
+     "uplift": 0.3
+    },
+    "fashion": {
+     "keywords": [
+      "raincoat",
+      "jacket",
+      "umbrella"
+     ],
+     "uplift": 0.4
+    },
+    "electronics": {
+     "keywords": [
+      "torch",
+      "emergency",
+      "inverter",
+      "battery",
+      "power bank"
+     ],
+     "uplift": 0.3
+    }
+   }
+  }
+ ]
+}

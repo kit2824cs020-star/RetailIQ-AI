@@ -1,0 +1,39 @@
+# Full local stack:  docker compose up --build
+# For MongoDB Atlas instead of the bundled mongo, set MONGODB_URL in .env and delete the `mongo` service.
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes: [mongo_data:/data/db]
+    healthcheck: { test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"], interval: 10s, retries: 6 }
+
+  ai-service:
+    build: ./ai-service
+    restart: unless-stopped
+    volumes: [model_data:/data/models]
+    ports: ["8001:8001"]
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    depends_on: { mongo: { condition: service_healthy } }
+    environment:
+      APP_ENV: production
+      MONGODB_URL: ${MONGODB_URL:-mongodb://mongo:27017}
+      MONGODB_DB: ${MONGODB_DB:-smart_grocery_ai}
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET in .env}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+      AI_SERVICE_URL: http://ai-service:8001
+    ports: ["8000:8000"]
+
+  frontend:
+    build:
+      context: ./frontend
+      args: { NEXT_PUBLIC_API_URL: ${PUBLIC_API_URL:-http://localhost:8000} }
+    restart: unless-stopped
+    depends_on: [backend]
+    ports: ["3000:3000"]
+
+volumes: { mongo_data: {}, model_data: {} }
