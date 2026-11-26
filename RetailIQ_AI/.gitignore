@@ -1,8 +1,75 @@
-node_modules/
-.next/
-__pycache__/
-*.pyc
+
+# =========================
+# Environment & Secrets
+# =========================
 .env
-.env.local
-ai-service/saved_models/*.json
+.env.*
+!.env.example
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual Environments
 .venv/
+venv/
+env/
+
+# =========================
+# Node.js
+# =========================
+node_modules/
+
+# =========================
+# Next.js
+# =========================
+.next/
+out/
+build/
+dist/
+
+# =========================
+# ML Models & Large Files
+# =========================
+saved_models/
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# IDE & OS
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Testing / Coverage
+# =========================
+coverage/
+.nyc_output/
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
