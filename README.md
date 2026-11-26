@@ -286,7 +286,3 @@ RetailIQ_AI/
 - OCR may require a Gemini key for reliable handwritten text; Tesseract is better suited to printed documents.
 - Model availability depends on installed ML dependencies. Unavailable models are reported rather than assigned fabricated scores.
 - Replace the demo account and rotate all secrets before a production launch.
-
-## License
-
-Add your preferred license file here (for example, MIT, Apache-2.0, or a proprietary license) before publishing the repository.
